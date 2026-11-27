@@ -2,10 +2,8 @@
 
 <!-- HEADER BANNER — click to open the résumé -->
 <a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:161B22,50:1F6FEB,75:58A6FF,100:79C0FF&height=200&section=header&text=&fontSize=0&animation=fadeIn" alt="Header banner — click to open résumé" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:161B22,50:1F6FEB,75:58A6FF,100:79C0FF&height=230&section=header&text=JAYESH%20VANIYAR&fontSize=56&fontColor=FFFFFF&fontAlignY=38&stroke=58A6FF&strokeWidth=2&animation=twinkling&desc=Full-Stack%20Developer%20%E2%80%A2%20Commit%20Metro&descSize=16&descAlignY=58" alt="Jayesh Vaniyar — click to open résumé" />
 </a>
-
-# `JAYESH VANIYAR`
 
 <a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html">
   <img src="assets/resume-icon.svg" alt="Open Résumé" />
