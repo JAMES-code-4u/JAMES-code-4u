@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- HEADER BANNER — click to open the résumé -->
-<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html">
+<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html" target="_blank" rel="noopener noreferrer">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:161B22,50:1F6FEB,75:58A6FF,100:79C0FF&height=230&section=header&text=JAYESH%20VANIYAR&fontSize=56&fontColor=FFFFFF&fontAlignY=38&stroke=58A6FF&strokeWidth=2&animation=twinkling&desc=Full-Stack%20Developer&descSize=16&descAlignY=58" alt="Jayesh Vaniyar — click to open résumé" />
 </a>
 
-<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html">
+<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html" target="_blank" rel="noopener noreferrer">
   <img src="assets/resume-icon.svg" alt="Open Résumé" />
 </a>
 
@@ -139,13 +139,15 @@ $ git log --graph --oneline --career
 
 <div align="center">
 
-<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html">
+<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html" target="_blank" rel="noopener noreferrer">
   <img src="assets/resume-icon.svg" alt="Open Résumé" />
 </a>
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/jayesh-vaniyar-63aa63195)
+<a href="https://www.linkedin.com/in/jayesh-vaniyar-63aa63195" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
+</a>
 
 </div>
 
@@ -361,11 +363,13 @@ flowchart LR
 ## `⟦08⟧` Transfer Stations — Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-JAMES--code--4u-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAMES-code-4u)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayesh-vaniyar-63aa63195)
+<a href="https://www.linkedin.com/in/jayesh-vaniyar-63aa63195" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
 <br><br>
 
-<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html">
+<a href="https://htmlpreview.github.io/?https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/resume.html" target="_blank" rel="noopener noreferrer">
   <img src="assets/resume-icon.svg" alt="Open Résumé" />
 </a>
 
