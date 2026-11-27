@@ -1,11 +1,15 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:161B22,50:1F6FEB,75:58A6FF,100:79C0FF&height=220&section=header&text=METRO%2F%2FOS&fontSize=60&fontColor=C9D1D9&fontAlignY=38&desc=node%20%3A%3A%20jayesh-01%20%20%E2%80%A2%20%20status%20%3A%3A%20online&descSize=16&descAlignY=58&animation=fadeIn" />
+<!-- HEADER BANNER — click to open the résumé -->
+<a href="https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/jayesh.js">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:161B22,50:1F6FEB,75:58A6FF,100:79C0FF&height=220&section=header&text=jayesh.js&fontSize=64&fontColor=C9D1D9&fontAlignY=38&desc=%E2%86%B3%20click%20to%20open%20r%C3%A9sum%C3%A9%20%20%E2%80%A2%20%20%24%20node%20jayesh.js&descSize=16&descAlignY=58&animation=fadeIn" alt="jayesh.js — click to open résumé" />
+</a>
 
-# 🚇 `JAYESH VANIYAR`
+# `JAYESH VANIYAR`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&width=650&height=40&lines=%24+sudo+boot+--node+jayesh-01;%E2%96%B6+Next+Stop%3A+Full-Stack+Developer;%E2%96%B6+Routing+Code+from+Concept+to+Production;%E2%96%B6+Real-Time+%E2%80%A2+WebRTC+%E2%80%A2+Socket.io;%E2%96%B6+All+Lines+Operational+%E2%9C%93" alt="Typing SVG" />
+[![Open jayesh.js](https://img.shields.io/badge/%7B%20%7D-open_jayesh.js_→_résumé-F7DF1E?style=for-the-badge&labelColor=0D1117&logo=javascript&logoColor=F7DF1E)](https://github.com/JAMES-code-4u/JAMES-code-4u/blob/main/jayesh.js)
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&width=650&height=40&lines=%24+node+jayesh.js;%E2%96%B6+Next+Stop%3A+Full-Stack+Developer;%E2%96%B6+Routing+Code+from+Concept+to+Production;%E2%96%B6+Real-Time+%E2%80%A2+WebRTC+%E2%80%A2+Socket.io;%E2%96%B6+All+Lines+Operational+%E2%9C%93" alt="Typing SVG" />
 
 <br>
 
@@ -23,7 +27,7 @@
 <!-- ═══════════════════════════════════════════════════════ -->
 
 ```diff
-@@ METRO//OS v26.11 :: boot sequence :: node jayesh-01 @@
+@@ $ node jayesh.js :: boot sequence @@
 
 + [  OK  ] Mounted /dev/brain .................................. caffeine 87%
 + [  OK  ] Started frontend.line ............... react · vite · css3
@@ -47,36 +51,9 @@
 
 </div>
 
-```text
-╭──────────────────────────────────────────────────────────────────────────────╮
-│ ▓▓ METRO//OS   $ sys.map --topology --live              ● ONLINE  ▲ 99.9% ▓▓ │
-╰──────────────────────────────────────────────────────────────────────────────╯
-
-     CLIENT ZONE                  CORE ROUTER                   DATA ZONE
-   ┌──────────────┐           ┌────────────────┐            ┌──────────────┐
-   │ L1 FRONTEND  │   HTTPS   │ L2 BACKEND     │    SQL     │ L4 STORAGE   │
-   ├──────────────┤◀━━━━━━━━━▶├────────────────┤◀━━━━━━━━━━▶├──────────────┤
-   │ ◉ React      │   REST    │ ◉ Node.js      │            │ ◉ SQLite     │
-   │ ● Vite       │           │ ● Express      │            │ ● File I/O   │
-   │ ● HTML5      │           │ ● JWT Auth     │            │ ● Uploads    │
-   │ ● CSS3       │           │ ● REST API     │            └──────────────┘
-   │ ● Glass UI   │           └───────┬────────┘
-   └──────┬───────┘                   │ ws://
-          │ P2P                       │
-          │       ┌───────────────────┴──────────────────────┐
-          │       │ L3 REALTIME BUS                          │
-          └━━━━━━▶├──────────────────────────────────────────┤
-                  │ ◉ Socket.io   ● WebRTC   ● Web Speech    │
-                  └──────────────────────────────────────────┘
-
- ── LINE STATUS ────────────────────────────────────────────────────────────────
-  L1  FRONTEND   ██████████████████░░  90%   ONLINE    latency  12ms
-  L2  BACKEND    ████████████████░░░░  80%   ONLINE    latency  18ms
-  L3  REALTIME   ███████████████░░░░░  75%   ONLINE    latency   4ms
-  L4  STORAGE    ████████████░░░░░░░░  60%   ONLINE    latency   2ms
- ───────────────────────────────────────────────────────────────────────────────
-  ◉ interchange   ● station   ━━ data route   ── control route   ◀▶ duplex
-```
+<div align="center">
+<img src="assets/system-map.svg" width="100%" alt="Animated system map — data packets flowing between frontend, backend, realtime and storage layers" />
+</div>
 
 <!-- ═══════════════════════════════════════════════════════ -->
 <!--                        ABOUT ME                         -->
@@ -277,7 +254,7 @@ sequenceDiagram
 </div>
 
 ```text
-┌─[ jayesh@metro-os ]─[ ~/terminus ]
+┌─[ jayesh@jayesh.js ]─[ ~/terminus ]
 └──╼ $ ./end-of-line.sh
 
    Thanks for riding the Jayesh Vaniyar Metro.
