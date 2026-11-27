@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jayesh Vaniyar — Résumé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg:         #0D1117;
+    --surface:    #161B22;
+    --border:     #30363D;
+    --text:       #C9D1D9;
+    --text-dim:   #8B949E;
+    --blue:       #58A6FF;
+    --green:      #3FB950;
+    --orange:     #D29922;
+    --red:        #F85149;
+    --purple:     #BC8CFF;
+    --cyan:       #76D9E6;
+    --yellow-js:  #F7DF1E;
+    --mono:       'JetBrains Mono', monospace;
+    --sans:       'Inter', system-ui, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── scrollbar ─────────────────────────────────── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+  /* ── top banner ────────────────────────────────── */
+  .banner {
+    background: linear-gradient(135deg, #0D1117 0%, #161B22 40%, #1F6FEB 100%);
+    padding: 60px 40px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 40px,
+      rgba(88,166,255,0.03) 40px,
+      rgba(88,166,255,0.03) 41px
+    );
+  }
+  .banner h1 {
+    font-family: var(--mono);
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #fff;
+    position: relative;
+  }
+  .banner .tagline {
+    font-family: var(--mono);
+    color: var(--blue);
+    font-size: 1rem;
+    margin-top: 8px;
+    position: relative;
+  }
+  .banner .meta {
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    margin-top: 16px;
+    position: relative;
+  }
+  .banner .meta a { color: var(--blue); text-decoration: none; }
+  .banner .meta a:hover { text-decoration: underline; }
+  .banner .meta span { margin: 0 8px; }
+
+  /* ── status badges ─────────────────────────────── */
+  .badges {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .badge {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .badge.green  { color: var(--green);  border-color: var(--green); }
+  .badge.blue   { color: var(--blue);   border-color: var(--blue); }
+  .badge.orange { color: var(--orange); border-color: var(--orange); }
+
+  /* ── layout ────────────────────────────────────── */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* ── section header ────────────────────────────── */
+  .section {
+    margin-bottom: 48px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-num {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--blue);
+    background: rgba(88,166,255,0.1);
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+  .section-title {
+    font-family: var(--mono);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+  }
+
+  /* ── about ─────────────────────────────────────── */
+  .about-text {
+    color: var(--text);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    border-left: 3px solid var(--blue);
+  }
+
+  /* ── metro line (timeline) ─────────────────────── */
+  .metro-line {
+    position: relative;
+    padding-left: 36px;
+  }
+  .metro-line::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, var(--green), var(--blue), var(--orange));
+    border-radius: 2px;
+  }
+  .metro-stop {
+    position: relative;
+    margin-bottom: 32px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: border-color 0.3s;
+  }
+  .metro-stop:hover {
+    border-color: var(--blue);
+  }
+  .metro-stop::before {
+    content: '';
+    position: absolute;
+    left: -32px;
+    top: 26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 3px solid var(--green);
+    background: var(--bg);
+    z-index: 1;
+  }
+  .metro-stop:nth-child(2)::before { border-color: var(--blue); }
+  .metro-stop:nth-child(3)::before { border-color: var(--orange); }
+  .metro-stop:nth-child(4)::before { border-color: var(--purple); }
+
+  .stop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .stop-title {
+    font-weight: 700;
+    color: #fff;
+    font-size: 1rem;
+  }
+  .stop-period {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    background: var(--bg);
+    padding: 2px 10px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .stop-subtitle {
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+  }
+  .stop-highlights {
+    list-style: none;
+    padding: 0;
+  }
+  .stop-highlights li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 6px;
+    color: var(--text);
+    font-size: 0.88rem;
+  }
+  .stop-highlights li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 700;
+  }
+
+  /* ── skills grid ───────────────────────────────── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+  }
+  .skill-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    transition: border-color 0.3s;
+  }
+  .skill-card:hover { border-color: var(--blue); }
+  .skill-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .skill-label.l1 { color: var(--green); }
+  .skill-label.l2 { color: var(--blue); }
+  .skill-label.l3 { color: var(--orange); }
+  .skill-label.l4 { color: var(--purple); }
+  .skill-label.l5 { color: var(--cyan); }
+  .skill-label.l6 { color: var(--red); }
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .skill-tag {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    padding: 3px 10px;
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  /* ── projects ──────────────────────────────────── */
+  .project-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 16px;
+    transition: border-color 0.3s;
+  }
+  .project-card:hover { border-color: var(--green); }
+  .project-name {
+    font-weight: 700;
+    color: #fff;
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+  }
+  .project-name a { color: var(--blue); text-decoration: none; }
+  .project-name a:hover { text-decoration: underline; }
+  .project-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 14px;
+  }
+  .project-stack span {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: rgba(88,166,255,0.1);
+    color: var(--blue);
+    border: 1px solid rgba(88,166,255,0.2);
+  }
+  .project-status {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    float: right;
+    padding: 2px 10px;
+    border-radius: 12px;
+    border: 1px solid var(--green);
+    color: var(--green);
+  }
+  .project-status.academic { border-color: var(--blue); color: var(--blue); }
+
+  /* ── education & achievements ──────────────────── */
+  .edu-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .edu-score {
+    font-family: var(--mono);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--green);
+  }
+  .achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-top: 12px;
+  }
+  .achievement-icon {
+    font-size: 1.3rem;
+  }
+
+  /* ── footer ────────────────────────────────────── */
+  .footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .footer-terminal {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    background: var(--surface);
+    padding: 20px 24px;
+    border-radius: 8px;
+    display: inline-block;
+    text-align: left;
+    border: 1px solid var(--border);
+  }
+  .footer-terminal .prompt { color: var(--green); }
+  .footer-terminal .cmd { color: #fff; }
+
+  /* ── responsive ────────────────────────────────── */
+  @media (max-width: 600px) {
+    .banner { padding: 40px 20px 30px; }
+    .banner h1 { font-size: 1.6rem; }
+    .container { padding: 24px 16px 60px; }
+    .skills-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── animations ────────────────────────────────── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .section {
+    animation: fadeUp 0.6s ease-out both;
+  }
+  .section:nth-child(2) { animation-delay: 0.1s; }
+  .section:nth-child(3) { animation-delay: 0.2s; }
+  .section:nth-child(4) { animation-delay: 0.3s; }
+  .section:nth-child(5) { animation-delay: 0.4s; }
+  .section:nth-child(6) { animation-delay: 0.5s; }
+  .section:nth-child(7) { animation-delay: 0.6s; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ BANNER ═══════════════ -->
+<header class="banner">
+  <h1>JAYESH VANIYAR</h1>
+  <div class="tagline">▶ Full-Stack Developer · AI-Accelerated Engineering</div>
+  <div class="meta">
+    <a href="mailto:jayeshvaniyar@gmail.com">jayeshvaniyar@gmail.com</a>
+    <span>·</span>
+    <a href="https://linkedin.com/in/jayesh-vaniyar" target="_blank">LinkedIn</a>
+    <span>·</span>
+    <a href="https://github.com/JAMES-code-4u" target="_blank">GitHub</a>
+    <span>·</span>
+    Ahmedabad, India
+  </div>
+  <div class="badges">
+    <span class="badge green">● Available for Opportunities</span>
+    <span class="badge blue">B.Tech 2026</span>
+    <span class="badge orange">CGPA 9.2</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <span class="section-title">About</span>
+    </div>
+    <div class="about-text">
+      A forward-thinking software developer specializing in AI-accelerated development,
+      full-stack engineering, and rapid product iteration. Adept at orchestrating advanced
+      AI tools to write, debug, and optimize robust codebases across modern stacks, including
+      Java, Node.js, and Express. Combines a strong understanding of core IT principles with
+      modern workflow automation to architect scalable RESTful APIs and manage dynamic data
+      layers using MongoDB. A natural problem-solver who views AI as a force multiplier for
+      high-performance React frontends and clean backend logic under tight deadlines.
+    </div>
+  </div>
+
+  <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <span class="section-title">Experience</span>
+    </div>
+    <div class="metro-line">
+      <div class="metro-stop">
+        <div class="stop-header">
+          <span class="stop-title">Software Engineer Trainee — Signal & Telecommunication</span>
+          <span class="stop-period">Jan 2025 — Apr 2025</span>
+        </div>
+        <div class="stop-subtitle">Western Railway, Ministry of Railways (Govt. of India), Ahmedabad</div>
+        <ul class="stop-highlights">
+          <li>Gained practical knowledge of railway telecommunication infrastructure at the DRM Office</li>
+          <li>Analyzed the architecture of the Passenger Reservation System (PRS) & Passenger Information System</li>
+          <li>Configured, operated and maintained routers, exchanges, and CCTV systems</li>
+          <li>Trained on the Control Communication System for railway operations and coordination</li>
+          <li>Assisted in diagnostic and repair processes for telecom equipment at the divisional Repair Center</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ EDUCATION ═══════════════ -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <span class="section-title">Education</span>
+    </div>
+    <div class="edu-card">
+      <div>
+        <div style="font-weight:700; color:#fff; font-size:1.05rem;">B.Tech in Computer Engineering</div>
+        <div style="color:var(--text-dim); font-size:0.9rem; margin-top:4px;">Gandhinagar University · 2022 — 2026</div>
+      </div>
+      <div class="edu-score">9.2 CGPA</div>
+    </div>
+    <div class="achievement-item">
+      <span class="achievement-icon">🏆</span>
+      <span>Selected for <strong>Smart India Hackathon (SIH) 2024</strong></span>
+    </div>
+  </div>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <span class="section-title">Tech Stack</span>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-label l1">Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-label l2">Frontend</div>
+        <div class="skill-tags">
+          <span class="skill-tag">React.js</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Vite</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-label l3">Backend</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express.js</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">JWT</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-label l4">Database</div>
+        <div class="skill-tags">
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">NoSQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-label l5">Real-Time & Automation</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Socket.io</span>
+          <span class="skill-tag">WebRTC</span>
+          <span class="skill-tag">Web Speech API</span>
+          <span class="skill-tag">Puppeteer</span>
+          <span class="skill-tag">Chrome Extensions MV3</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-label l6">Networking</div>
+        <div class="skill-tags">
+          <span class="skill-tag">LAN/WAN</span>
+          <span class="skill-tag">Router Config</span>
+          <span class="skill-tag">CCTV Systems</span>
+          <span class="skill-tag">Telecom Protocols</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <span class="section-title">Projects</span>
+    </div>
+
+    <div class="project-card">
+      <span class="project-status">● In Service</span>
+      <div class="project-name">
+        ChatVerse — Real-time Chat Application
+        &nbsp;<a href="https://github.com/JAMES-code-4u/chat_App">↗ repo</a>
+      </div>
+      <div class="project-stack">
+        <span>Node.js</span><span>React</span><span>MongoDB</span>
+        <span>Socket.io</span><span>WebRTC</span><span>Web Speech API</span>
+      </div>
+      <ul class="stop-highlights">
+        <li>Built a real-time chat application with instant WebSocket messaging</li>
+        <li>Video/voice calls via WebRTC with STUN servers, mute/camera toggles, PIP</li>
+        <li>AI voice chat using Web Speech API — speech-to-text & text-to-speech</li>
+        <li>Voice and video call recording, AI avatars for chat</li>
+        <li>Drag & drop file sharing for images, videos, audio, zip files</li>
+        <li>JWT authentication, real-time presence tracking, responsive glassmorphism UI</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <span class="project-status academic">● Academic</span>
+      <div class="project-name">The Doppelganger — Visual Web Archiving & Customization Sandbox</div>
+      <div class="project-stack">
+        <span>React.js</span><span>Node.js</span><span>Express.js</span>
+        <span>MongoDB</span><span>Puppeteer</span><span>MutationObserver</span>
+      </div>
+      <ul class="stop-highlights">
+        <li>Full-stack app to fetch, render, and visually customize webpage layouts in an isolated sandbox</li>
+        <li>Puppeteer captures clean layouts with absolute base paths and rendering configs</li>
+        <li>Interactive design studio with real-time drag-and-drop, style editing, and text modification</li>
+        <li>DOM MutationObserver syncs iframe layout changes back to a React code-editor view</li>
+        <li>Strict HTML5 sandbox rules neutralize cross-origin crashes and navigation loops</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <span class="project-status academic">● Academic</span>
+      <div class="project-name">Stream Video Grabber — Browser Video Downloader Extension</div>
+      <div class="project-stack">
+        <span>JavaScript ES6+</span><span>Chrome Extensions MV3</span>
+        <span>Service Workers</span><span>Fetch API</span>
+      </div>
+      <ul class="stop-highlights">
+        <li>Chrome extension that detects, captures, and downloads embedded video streams in one click</li>
+        <li>Parses MP4 & HLS/M3U8 media manifests to extract direct video URLs</li>
+        <li>Responsive popup UI with available resolutions, file sizes, and progress bars</li>
+        <li>Async chunked downloading for stable, high-speed downloads on large files</li>
+        <li>Built to Manifest V3 with scoped permissions and non-persistent service workers</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <div class="footer">
+    <div class="footer-terminal">
+      <span class="prompt">jayesh@résumé</span> <span class="cmd">~ $ echo "Thanks for reading!"</span><br />
+      Thanks for reading!<br /><br />
+      <span class="prompt">jayesh@résumé</span> <span class="cmd">~ $ node jayesh.js --contact</span><br />
+      📧 jayeshvaniyar@gmail.com<br />
+      🔗 <a href="https://linkedin.com/in/jayesh-vaniyar" style="color:var(--blue);">linkedin.com/in/jayesh-vaniyar</a><br />
+      🐙 <a href="https://github.com/JAMES-code-4u" style="color:var(--blue);">github.com/JAMES-code-4u</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -100,6 +100,19 @@ module.exports = jayesh;
 
 // ─── $ node jayesh.js ────────────────────────────────────────────────
 if (require.main === module) {
+  // Open the HTML résumé in the default browser
+  const { exec } = require("child_process");
+  const path = require("path");
+  const resumePath = path.join(__dirname, "resume.html");
+  const url = `file://${resumePath.replace(/\\/g, "/")}`;
+
+  const cmds = { win32: `start "" "${url}"`, darwin: `open "${url}"`, linux: `xdg-open "${url}"` };
+  exec(cmds[process.platform] || cmds.linux, (err) => {
+    if (err) console.log(`\n  Open manually: ${url}\n`);
+    else console.log(`\n  🚇 Résumé opened in your browser!\n`);
+  });
+
+  // Also print the terminal version below
   const c = (code) => (s) => `\x1b[${code}m${s}\x1b[0m`;
   const blue = c("38;5;75"), green = c("38;5;77"), dim = c("2"), bold = c("1");
   const rule = dim("─".repeat(60));

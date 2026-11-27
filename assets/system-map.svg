@@ -87,7 +87,7 @@
 
     <!-- route labels -->
     <text x="295" y="140" class="lbl" text-anchor="middle">HTTPS·REST</text>
-    <text x="605" y="140" class="lbl" text-anchor="middle">SQL</text>
+    <text x="605" y="140" class="lbl" text-anchor="middle">QUERY</text>
     <text x="472" y="290" class="lbl">ws://</text>
     <text x="150" y="305" class="lbl">P2P</text>
 
@@ -110,9 +110,9 @@
       <text x="54" y="100" class="hd" fill="#3FB950" style="fill:#3FB950">L1 · FRONTEND</text>
       <circle cx="58" cy="130" r="5" fill="none" stroke="#3FB950" stroke-width="2"/><circle cx="58" cy="130" r="2" fill="#3FB950"/>
       <text x="72" y="134" class="t">React</text>
-      <circle cx="58" cy="155" r="3.5" fill="#3FB950"/><text x="72" y="159" class="t">Vite</text>
-      <circle cx="58" cy="180" r="3.5" fill="#3FB950"/><text x="72" y="184" class="t">HTML5</text>
-      <circle cx="58" cy="205" r="3.5" fill="#3FB950"/><text x="72" y="209" class="t">CSS3</text>
+      <circle cx="58" cy="155" r="3.5" fill="#3FB950"/><text x="72" y="159" class="t">Next.js</text>
+      <circle cx="58" cy="180" r="3.5" fill="#3FB950"/><text x="72" y="184" class="t">Vite</text>
+      <circle cx="58" cy="205" r="3.5" fill="#3FB950"/><text x="72" y="209" class="t">HTML5 · CSS3</text>
       <circle cx="58" cy="230" r="3.5" fill="#3FB950"/><text x="72" y="234" class="t">Glass UI</text>
     </g>
 
@@ -126,6 +126,7 @@
       <circle cx="368" cy="155" r="3.5" fill="#58A6FF"/><text x="382" y="159" class="t">Express</text>
       <circle cx="368" cy="180" r="3.5" fill="#58A6FF"/><text x="382" y="184" class="t">JWT Auth</text>
       <circle cx="368" cy="205" r="3.5" fill="#58A6FF"/><text x="382" y="209" class="t">REST API</text>
+      <circle cx="368" cy="230" r="3.5" fill="#58A6FF"/><text x="382" y="234" class="t">Puppeteer</text>
     </g>
 
     <!-- L4 STORAGE -->
@@ -134,9 +135,9 @@
       <rect x="660" y="80" width="200" height="30" rx="8" fill="#BC8CFF" fill-opacity=".12"/>
       <text x="674" y="100" class="hd" fill="#BC8CFF" style="fill:#BC8CFF">L4 · STORAGE</text>
       <circle cx="678" cy="130" r="5" fill="none" stroke="#BC8CFF" stroke-width="2"/><circle cx="678" cy="130" r="2" fill="#BC8CFF"/>
-      <text x="692" y="134" class="t">SQLite</text>
-      <circle cx="678" cy="155" r="3.5" fill="#BC8CFF"/><text x="692" y="159" class="t">File I/O</text>
-      <circle cx="678" cy="180" r="3.5" fill="#BC8CFF"/><text x="692" y="184" class="t">Uploads</text>
+      <text x="692" y="134" class="t">MongoDB</text>
+      <circle cx="678" cy="155" r="3.5" fill="#BC8CFF"/><text x="692" y="159" class="t">NoSQL Docs</text>
+      <circle cx="678" cy="180" r="3.5" fill="#BC8CFF"/><text x="692" y="184" class="t">File Uploads</text>
     </g>
 
     <!-- L3 REALTIME BUS -->
@@ -156,7 +157,7 @@
       <text x="40" y="450" class="lbl">LINE STATUS — LIVE THROUGHPUT</text>
 
       <text x="40" y="478" class="t"><tspan fill="#3FB950" style="fill:#3FB950">L1</tspan>  FRONTEND</text>
-      <text x="220" y="478" class="dim">react · vite · css3</text>
+      <text x="220" y="478" class="dim">react · next.js · vite</text>
       <rect x="430" y="469" width="300" height="10" rx="5" fill="#21262D"/>
       <rect x="430" y="469" width="200" height="10" rx="5" fill="#3FB950">
         <animate attributeName="width" dur="4s" values="200;270;160;250;200" repeatCount="indefinite"/>
@@ -177,7 +178,7 @@
       </rect>
 
       <text x="40" y="553" class="t"><tspan fill="#BC8CFF" style="fill:#BC8CFF">L4</tspan>  STORAGE</text>
-      <text x="220" y="553" class="dim">sqlite · file i/o</text>
+      <text x="220" y="553" class="dim">mongodb · nosql</text>
       <rect x="430" y="544" width="300" height="10" rx="5" fill="#21262D"/>
       <rect x="430" y="544" width="140" height="10" rx="5" fill="#BC8CFF">
         <animate attributeName="width" dur="5s" values="140;210;120;180;140" repeatCount="indefinite"/>
