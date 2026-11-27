@@ -11,7 +11,7 @@ const jayesh = {
   role: "Full-Stack Developer",
   location: "Ahmedabad, India",
   email: "jayeshvaniyar@gmail.com",
-  linkedin: "https://linkedin.com/in/jayesh-vaniyar",
+  linkedin: "https://www.linkedin.com/in/jayesh-vaniyar-63aa63195",
   github: "https://github.com/JAMES-code-4u",
 
   about:

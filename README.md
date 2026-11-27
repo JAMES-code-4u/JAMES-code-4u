@@ -145,7 +145,7 @@ $ git log --graph --oneline --career
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://linkedin.com/in/jayesh-vaniyar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/jayesh-vaniyar-63aa63195)
 
 </div>
 
@@ -361,7 +361,7 @@ flowchart LR
 ## `⟦08⟧` Transfer Stations — Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-JAMES--code--4u-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAMES-code-4u)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jayesh-vaniyar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jayesh--vaniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayesh-vaniyar-63aa63195)
 
 <br><br>
 
