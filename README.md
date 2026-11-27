@@ -232,11 +232,12 @@ const jayesh = {
 
 ## 🐍 Contribution Metro Map
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JAMES-code-4u/JAMES-code-4u/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JAMES-code-4u/JAMES-code-4u/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/JAMES-code-4u/JAMES-code-4u/output/github-snake-dark.svg" />
-</picture>
+<img src="https://github.com/JAMES-code-4u/JAMES-code-4u/blob/output/github-snake-dark.svg" alt="Snake animation" />
+
+<!-- If the snake above doesn't show, go to your repo → Actions tab → "Generate Snake Animation" → "Run workflow" to generate it. -->
+<!-- Alternative: Contribution graph that works instantly ↓ -->
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JAMES-code-4u&theme=github_dark" width="95%" />
 
 </div>
 
